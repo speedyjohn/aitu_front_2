@@ -1,0 +1,5 @@
+node_modules
+dist
+dist-profile
+*.log
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "name": "aitu-front-2",
+  "private": true,
+  "workspaces": ["initial", "optimized"],
+  "scripts": {
+    "dev:initial": "npm run dev -w initial",
+    "dev:optimized": "npm run dev -w optimized",
+    "build": "npm run build -w initial && npm run build -w optimized"
+  }
+}
